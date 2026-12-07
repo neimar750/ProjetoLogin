@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="row justify-content-center mt-4">
+    <div class="col-md-4">
+        <h2 class="mb-3">Login</h2>
+
+        <form asp-controller="Conta" asp-action="Login" method="post">
+            <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" id="email" name="email" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="senha" class="form-label">Senha</label>
+                <input type="password" id="senha" name="senha" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Entrar</button>
+            <div class="text-center mt-3">
+                <a asp-controller="Conta" asp-action="Register">Não tem conta? Cadastre-se</a>
+            </div>
+        </form>
+    </div>
+</div>
